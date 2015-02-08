@@ -1,7 +1,5 @@
 The hardware of this project is supposed to comprise a few different systems, all of which will hopefully be on the same main controller board. 
 
-![](\pics\High Level Diagram.png)
-
 Some of the main features required:
 
 * Brushed motor controllers
