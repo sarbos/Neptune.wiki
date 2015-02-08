@@ -1,0 +1,1 @@
+The device software is written in c/c++.
