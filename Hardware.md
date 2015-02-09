@@ -12,3 +12,5 @@ Some of the main features required:
 * PWM connections (Servo control)
 * I2c, SPI, and UART connections for expandability
 
+Compatibility with the Raspberry Pi and other devices is meant specifically to allow the control board to act as a slave to the Pi through ethernet, UART, or one of the various other interfaces. The Pi could provide the heavy lifting for semi autonomous algorithms, or even have most of the host application hosted as a web page, to offload some of the processing back into the device.
+
