@@ -10,7 +10,14 @@ The protocol has the following requirements:
 * emergency alerts (leak in hull, pressure to high, overheating, etc.)
 
 ## Format
-Each packet will have a packet header, and data field.
+Each packet will have have a header, and then the data.
+
+|Transmitted Packet|
+|------------------|
+|TCP               |
+|Neptune Header    |
+|Neptune data      |
+|TCP               |
 
 #### Header
 
