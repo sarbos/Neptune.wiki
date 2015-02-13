@@ -29,7 +29,7 @@ Each packet will have have a header, and then the data.
 
 #### Control Packets
 
-##### Speed Motor 
+##### Speed Motor - set a specific motor to a speed and direction.
 |Field       | Type         | Purpose
 |------------|--------------|--------------------------------------------------------------|
 |Motor ID    |unsigned byte | The specific motor to run
@@ -37,21 +37,21 @@ Each packet will have have a header, and then the data.
 |Speed       |float         | The raw speed to set (0.0-1.0)
 |Duration    |int           | How many cycles to stay at the speed
 
-##### Position Motor 
+##### Position Motor - move a motor to a specific position; most useful for servo's and steppers.
 |Field       | Type         | Purpose
 |------------|--------------|--------------------------------------------------------------|
 |Motor ID    |unsigned byte | The motor to run
 |Degree      |float         | Amount of rotation, can be in degree's or Radians depending on motor config. Can be more than a full rotation for multiple rotations, and negative for reverse.
 |Speed       |float         |the raw speed to set (0.0-1.0)
 
-##### Relay control
+##### Relay control - turn a peripheral on or off, such as lights, claws, and valves.
 |Field       | Type         | Purpose
 |------------|--------------|--------------------------------------------------------------|
 |Relay ID    |unsigned byte |
 |Enable      |bool          |
 
 
-##### Request Peripheral Status
+##### Request Peripheral Status - requests a property from a peripheral, such as a motors speed, a lights status, or a sensor value.
 |Field          | Type         | Purpose
 |---------------|--------------|--------------------------------------------------------------|
 |Peripheral type|unsigned byte | motor, light, servo, claw, limit switch
