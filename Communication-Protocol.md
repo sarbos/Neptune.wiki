@@ -26,7 +26,7 @@ Each packet will have a packet header, and data field.
 |Field       | Type         | Purpose
 |------------|--------------|--------------------------------------------------------------|
 |Motor ID    |unsigned byte | the motor to run
-|Direction   |bool          | true= forward false = reverse
+|Direction   |bool          | true=forward false=reverse
 |Speed       |float         |the raw speed to set (0.0-1.0)
 |Duration    |int           | how many cycles to stay at the speed
 
