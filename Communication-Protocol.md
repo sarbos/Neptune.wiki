@@ -25,16 +25,16 @@ Each packet will have a packet header, and data field.
 ##### Speed Motor 
 |Field       | Type         | Purpose
 |------------|--------------|--------------------------------------------------------------|
-|Motor ID    |unsigned byte | the motor to run
+|Motor ID    |unsigned byte | The specific motor to run
 |Direction   |bool          | true=forward false=reverse
-|Speed       |float         |the raw speed to set (0.0-1.0)
-|Duration    |int           | how many cycles to stay at the speed
+|Speed       |float         | The raw speed to set (0.0-1.0)
+|Duration    |int           | How many cycles to stay at the speed
 
 ##### Position Motor 
 |Field       | Type         | Purpose
 |------------|--------------|--------------------------------------------------------------|
-|Motor ID    |unsigned byte |the motor to run
-|Degree      |float         |amount of rotation, can be in degree's or radians depending on motor config. Can be more than a full rotation for multiple rotations, and negative for reverse.
+|Motor ID    |unsigned byte | The motor to run
+|Degree      |float         | Amount of rotation, can be in degree's or Radians depending on motor config. Can be more than a full rotation for multiple rotations, and negative for reverse.
 |Speed       |float         |the raw speed to set (0.0-1.0)
 
 ##### Relay control
