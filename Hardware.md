@@ -18,5 +18,5 @@ Compatibility with the Raspberry Pi and other devices is meant specifically to a
 ### Selected IC's
 The following IC's have been selected for the main control board to support the functions listed next to them:
 * ENC28J60 - Ethernet connectivity
-* DRV8800/8801 - Motor Controllers
+* DRV8801 - Motor Controllers
 
