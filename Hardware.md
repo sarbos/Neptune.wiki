@@ -20,4 +20,5 @@ The following IC's have been selected for the main control board to support the 
 * Wiznet w5500 - Ethernet connectivity
 * DRV8801 - Motor Controllers
 * LSM303DLHC - Accel, Mag
+* AL8805W5 - LED Driver
 
